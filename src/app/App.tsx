@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { BirthdayIntro } from './components/BirthdayIntro';
 import { PuzzleGame } from './components/PuzzleGame/PuzzleGame';
 import { WishMessage } from './components/WishMessage';
+import finalImg from "./assets/kavya-final.png";
 import '../styles/styles.css';
 import '../styles/intro.css';
 
